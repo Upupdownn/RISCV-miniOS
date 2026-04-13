@@ -80,6 +80,9 @@ void page_free(void *ptr);
 
 ### 6. 自旋锁
 使用 `gcc` 编译器的内置实现
+```C
+while (__sync_lock_test_and_set(&lock->locked, 1));
+```
 
 ### 7. Shell 交互系统
 支持命令：
